@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 250px;
+  padding: 10px;
+}
+
+button {
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.safe {
+  color: green;
+  font-weight: bold;
+}
+
+.caution {
+  color: orange;
+  font-weight: bold;
+}
+
+.high-risk {
+  color: red;
+  font-weight: bold;
+}

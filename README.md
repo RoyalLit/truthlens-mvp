@@ -30,6 +30,3 @@ The backend is included as a Git submodule to preserve independent development.
 - Avoids false positives
 - Warns users only when confidence is high
 
-## Status
-✅ MVP complete  
-🔒 Scope locked
